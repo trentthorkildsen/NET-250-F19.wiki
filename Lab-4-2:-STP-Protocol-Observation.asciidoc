@@ -1,0 +1,11 @@
+**Display port STP status/state**
+
+    SW1#show spanning-tree detail
+
+**Identify Root Bridge**
+
+* Root bridge is chosen based on the lowest **Bridge ID**, bridge ID is the Switch's priority combined with its vlan number. 
+
+**Display a VLAN's interface MAC address**
+
+    SW1#show interface vlan 1
