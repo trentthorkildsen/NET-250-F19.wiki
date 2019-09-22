@@ -1,0 +1,11 @@
+**Setting “enable” password:**
+
+* To require a password when going into privileged mode
+
+    From (config) mode, use the “enable secret set-a-password” command
+
+**Setting Encryption on the Password:**
+
+* By Default, the password will be cleartext in the configuration - ules you add: 
+
+    From (config) mode: service password encryption
