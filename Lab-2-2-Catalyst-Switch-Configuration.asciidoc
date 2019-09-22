@@ -1,0 +1,22 @@
+1. Connect Console Cable to Cisco Switch
+
+2. From command terminal on workstation, type **"sudo minicom -s"**
+
+    This will allow you to set the terminal settings to 
+    connect to the Cisco switch
+
+3. Press "A" to setup which serial port to use.  For our CentOS systems, it should be /dev/ttyUSB0  (that is a zero)
+
+4. Press "E" to change baud rate to 9600
+
+5. Escape back and press F to turn off hardware flow control
+
+6. "Save Setup to dfl"
+
+7. Select Exit - this will take you to the normal minicom session
+
+8. Power on switch, (plug it in), you should see the loading messages
+
+9. If you see a message asking to start the "initial configuration dialogue" - type "no"
+
+10. Set the hostname on the switch
