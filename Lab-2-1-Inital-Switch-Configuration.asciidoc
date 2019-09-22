@@ -1,0 +1,42 @@
+Modes on Cisco Switch/Router
+
+* User EXEC Mode: Basic monitoring and status commands 
+
+** Prompt: router>
+
+* Privileged EXEC Mode: Administrative access (root)
+
+** Prompt: router># 
+
+** CMD: enable
+
+* Global Config Mode: Device-Wide configuration settings
+
+** Prompt: router(config)#
+
+** CMD: configure
+
+* Interface configuration: Configure interface settings
+
+** Prompt: router(config-if)#
+
+** CMD: interface ethernet 0
+
+Setting Management IP of Switch
+
+** This is done by assigning an IP address to the switch on the default VLAN (Typically VLAN 1)
+
+    Switch(config)#interface Vlan1
+    Switch(config-if)#ip address 192.168.1.2 255.255.255.0
+    Switch(config-if)#ip default-gateway 192.168.1.1
+
+Saving configurations from running to startup config
+
+* Startup-config: This is the last version that was saved. If the router/switch was restarted, this is the config that would load
+
+** Running-config: This is the version of the config 
+currently running in memory. It has all of the config changes made at the command line since it was last saved.
+
+* To save running-config:
+
+** Command is: copy running-config startup-config (or abbreviated) Copy run start
