@@ -1,0 +1,7 @@
+**Command to show spanning-tree info**
+
+    SW1#show spanning-tree detail
+
+**Simulation Mode**: Shows individual packets as they move across the network
+
+**Protocol Filters**: Allows you to filter packets in simulation mode by protocol type 
