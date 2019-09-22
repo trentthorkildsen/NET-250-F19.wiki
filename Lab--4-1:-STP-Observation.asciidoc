@@ -1,5 +1,6 @@
 **Command to show spanning-tree info**
 
+    SW1#show spanning-tree
     SW1#show spanning-tree detail
 
 **Simulation Mode**: Shows individual packets as they move across the network
