@@ -6,6 +6,45 @@
 
 **Setting Encryption on the Password:**
 
-* By Default, the password will be cleartext in the configuration - ules you add: 
+* By Default, the password will be cleartext in the configuration - unless you add: 
 
     From (config) mode: service password encryption
+
+**Setting a username for remote logins**
+ 
+    SW1(config)#username **trent** privilege 15 password 0 **cisco**
+ 
+**Enabling SSH access on switch**
+ 
+* Generate RSA Keys
+
+    SW1(config)#crypto key generate rsa
+    SW1(config)#ip ssh authentication-retries 3
+    SW1(config)#ip ssh time-out 120
+
+* Give the Switch an IP address 
+
+**Telnet/ssh, Console access**
+
+* Allowing for CONSOLE Access
+
+    Switch(config)#line con 0
+    Switch(config-line)#password ciscoconsole
+    Switch(config-line)#logging synchronous
+    Switch(config-line)#login
+    Switch(config-line)#history size 15
+    Switch(config-line)#exec-timeout 6 45
+
+* Allowing Telnet Access
+
+    Switch(config)#line vty 0 15
+    Switch(config-line)#exec-timeout 8 20
+    Switch(config-line)#password set-a-password
+    Switch(config-line)#logging synchronous
+    Switch(config-line)#login
+    Switch(config-line)#history size 15
+
+**Show MAC table**
+    
+    SW1#show MAC address-table
+
