@@ -6,3 +6,5 @@
 ***
 
 # Topics
+
+* [[Lab 2-1 Inital Switch Configuration]]
