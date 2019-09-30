@@ -12,3 +12,5 @@
 * [[Lab 3-1: Configuring Switches in Packet Tracer]]
 * [[Lab  4-1: STP Observation]]
 * [[Lab 4-2: STP Protocol Observation]]
+* [[Resetting Catalyst 3750 to Factory Default]]
+* [[Resetting Password on Catalyst 3750]]
