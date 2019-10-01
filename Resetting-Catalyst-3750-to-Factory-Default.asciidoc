@@ -30,4 +30,6 @@
     
 **NOTE: These config files are synced with the configuration files in NVRAM - deleting them will cause the switch to boot without a startup-config and instead boot to the  factory-fresh default config**
 
+8. Type "boot" to boot the switch
+
   
