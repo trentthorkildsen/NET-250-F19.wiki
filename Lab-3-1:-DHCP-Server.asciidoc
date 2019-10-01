@@ -1,0 +1,19 @@
+* DHCP Pools
+
+     ** Set up DHCP pools using a DHCP server
+     
+     ** Create a Pool for each of the Vlans
+
+     ** Default gateway is the router address for that Vlan
+
+* DHCP IP Helper Address
+
+    ** Can be assigned to a physical or VLAN interface
+
+    ** If configured, grabs DHCP broadcasts seen on that interface and sends to DHCP server 
+    ** E.g. If DHCP server is 10.16.1.50
+
+    (config) interface vlan 100
+    (config-if) ip helper-address 10.16.1.50
+
+    ** Sends any DHCP broadcasts on VLAN 100 to the server
