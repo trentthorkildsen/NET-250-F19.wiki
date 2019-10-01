@@ -1,0 +1,32 @@
+**Some basic switch configuration can be found here:**
+
+https://github.com/trentthorkildsen/NET-250-F19/wiki/Lab-2-1-Inital-Switch-Configuration[Lab 2-1 Inital Switch Configuration]
+
+**Creating Vlans**
+
+* Access Port (for end-devices)
+
+    config terminal
+    Config interface 'port_name-number'
+    Switchport mode access
+    Switchport access vlan 'vlan_id'
+
+* Trunk ports (to connect switches)
+
+    Config terminal
+    Config interface 'port_name-number'
+    Switchport mode trunk
+    Switchport trunk allowed vlan 'vlan_range'
+
+* Configure interfaces in "ranges"
+
+    (config)interface range FastEthernet 0/x-y (let's you 
+    configure multiple ports at one time)
+
+    (config-if-range)switchport access vlan x (defines 
+    the vlan for all ports in the range)
+
+
+
+    
+
