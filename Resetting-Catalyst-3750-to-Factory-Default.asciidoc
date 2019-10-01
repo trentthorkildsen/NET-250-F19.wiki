@@ -1,0 +1,33 @@
+1. Connect to the switch via console port
+2. Turn off switch while still connected to switch
+3. Hold the "mode" button and power on the switch
+4. After 15 seconds an output will appear that is similar to the following:
+
+    The system has been interrupted prior to initializing 
+    the
+    flash filesystem.  The following commands will 
+    initialize
+    the flash filesystem, and finish loading the 
+    operating
+    system software:
+    flash_init
+    load_helper
+    boot
+    switch:
+
+5. You are now in recovery mode. Next you need to mount "flash". This allows you to work with the switches config files. This is done with the following cmd:
+
+    flash_init
+
+6. Use the following command to see the contents of the flash:
+
+    dir flash
+
+7. Delete the config data and the vlan data base using the following commands:
+
+    del flash:config.text
+    del flash:vlan.dat
+    
+**NOTE: These config files are synced with the configuration files in NVRAM - deleting them will cause the switch to boot without a startup-config and instead boot to the  factory-fresh default config**
+
+  
